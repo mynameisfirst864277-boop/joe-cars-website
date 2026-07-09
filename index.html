@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joe Cars</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<header>
+    <h1>Joe Cars</h1>
+    <p>Find Your Dream Car Today</p>
+    <a href="#cars">Browse Cars</a>
+</header>
+
+<section class="cars" id="cars">
+    <h2>Featured Cars</h2>
+
+    <input type="text" id="searchInput" placeholder="Search for a car...">
+
+    <select id="priceFilter">
+        <option value="all">All Prices</option>
+        <option value="20000">Under $20,000</option>
+        <option value="22000">Under $22,000</option>
+    </select>
+
+    <div class="car-list">
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e">
+            <h3>2018 BMW 3 Series</h3>
+            <p>$18,900</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+            <h3>2020 Toyota Camry</h3>
+            <p>$21,500</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8">
+            <h3>2019 Honda Accord</h3>
+            <p>$19,800</p>
+            <button class="favorite-btn">❤️ Favorite</button>
+        </div>
+    </div>
+</section>
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>Interested in one of our cars? Send us a message.</p>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button type="button" id="sendBtn">Send Message</button>
+    </form>
+</section>
+<footer>
+    <h3>Joe Cars</h3>
+    <p>Quality cars. Honest prices. Easy buying.</p>
+    <p>© 2026 Joe Cars. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
